@@ -2,6 +2,8 @@
 
 Arduino library for Futaba SD08FA / NA202SD08FA VFD displays.
 
+More from Somerled Design, including electronics kits, at [shop.somerled.design](https://shop.somerled.design).
+
 ## Features
 - Text output via `Print`
 - Cursor control (home, set cursor, blink)
